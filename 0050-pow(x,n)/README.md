@@ -135,6 +135,6 @@ Output: 1024.0 ✅
 
 ---
 
-## Key Takeaway
+## Key
 
 > Binary Exponentiation works by decomposing `x^n` into a product of `x^(powers of 2)`, reading the bits of `n` one by one. It is one of the most fundamental algorithms in competitive programming.
