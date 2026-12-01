@@ -1,6 +1,6 @@
 # LeetCode 50 — Pow(x, n)
 
-## Problem
+# Problem
 
 Implement `pow(x, n)`, which calculates `x` raised to the power `n` (i.e., `xⁿ`).
 
