@@ -11,7 +11,7 @@ Variable `X` starts at `0`. Given an array of operation strings
 (`"++X"`, `"X++"`, `"--X"`, `"X--"`), apply each one in order and
 return the final value of `X`.
 
-## Idea
+## Idea 
 
 Instead of comparing the entire string for each of the four forms,
 notice that the **middle character** (index `1`) of every operation
