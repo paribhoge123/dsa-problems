@@ -13,7 +13,7 @@ Find two lines that, together with the x-axis, form a container that holds the *
 - `2 <= n <= 10^5`
 - `0 <= height[i] <= 10^4`
 
----
+-----
 
 ## Approach — Two Pointers
 
