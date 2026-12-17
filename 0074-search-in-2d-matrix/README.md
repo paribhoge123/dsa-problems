@@ -9,7 +9,7 @@ Solution in C++ using a single binary search over the matrix treated as a flat s
 
 ## Problem
 
-You are given an `m x n` integer matrix with two properties::
+You are given an `m x n` integer matrix with two properties:
 
 1. Each row is sorted in non-decreasing order.
 2. The first integer of each row is greater than the last integer of the previous row.
