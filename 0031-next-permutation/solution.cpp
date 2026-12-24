@@ -5,7 +5,7 @@ public:
         //find the pivot
         int pivot = -1, n= nums.size();
 
-        for(int i = n-2; i>=0; i--){
+        for(int i = n-2; i>=0; i--){ 
             if(nums[i] < nums[i+1]){
                 pivot = i;
                 break;
